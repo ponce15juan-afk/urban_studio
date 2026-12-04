@@ -1,0 +1,10 @@
+import { StrictMode } from "react";
+import { createRoot } from "react-dom/client";
+import "@fontsource/permanent-marker";
+import "@fontsource/rubik-spray-paint";
+import "@fontsource/barlow-condensed/500.css";
+import "@fontsource/barlow-condensed/700.css";
+import App from "./App";
+import "./components/iso/iso.css";
+import "./styles/global.css";
+createRoot(document.getElementById("root")!).render(<StrictMode><App /></StrictMode>);
