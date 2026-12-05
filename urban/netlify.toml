@@ -1,0 +1,11 @@
+# Base directory is "urban" (set in the project settings), so paths here are relative to it.
+[build]
+  # Install from the lockfile first so tsc/vite are always available, then build.
+  command = "npm ci --no-audit --no-fund && npm run build"
+  publish = "dist"
+
+# Single-page app fallback: serve index.html for any route without a static file.
+[[redirects]]
+  from = "/*"
+  to = "/index.html"
+  status = 200
